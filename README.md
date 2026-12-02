@@ -11,7 +11,7 @@ funcionan.
 
 <sub><code>ahora</code> &nbsp;con el curso de cloud (AWS) y aprendiendo Rust por diversión.</sub>
 
-```text
+<pre>
 $ git log --oneline miguel
 
 9f3c2a1  (HEAD → 2026)  Especialización en Recursos y Servicios en la Nube · AWS
@@ -21,7 +21,7 @@ $ git log --oneline miguel
 c18b5e4  (ia-big-data)  Especialización en Inteligencia Artificial y Big Data
 2e41b7c  (daw)          Ciclo Superior de Desarrollo de Aplicaciones Web
 0000001                 init: descubrí la programación a los 25
-```
+</pre>
 
 ### // en producción
 
