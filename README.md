@@ -11,6 +11,8 @@ Desarrollo, optimizo y mantengo webs y APIs. Me formé en desarrollo web, me esp
 estudio cloud mientras trabajo con AWS cada día. Me gusta construir cosas que la gente usa de verdad, y entender por qué
 funcionan.
 
+<sub><code>ahora</code> &nbsp;montando porrones en Porrazo, con el curso de cloud (AWS) y aprendiendo Rust por diversión.</sub>
+
 ```text
 $ git log --oneline miguel
 
@@ -55,8 +57,11 @@ abiertos de MeteoGalicia.
 
 ### // con qué trabajo
 
-`PHP` `WordPress` `Laravel` `JavaScript` `React` `Next.js` `Astro` `Python` `PyTorch` `Spark` `Kafka` `Rust`
-`MySQL` `PostgreSQL` `SQLite` `AWS` `Docker`
+<p>
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-24352a?style=flat-square&logo=php&logoColor=a7d4b3" /> <img alt="WordPress" src="https://img.shields.io/badge/WordPress-24352a?style=flat-square&logo=wordpress&logoColor=a7d4b3" /> <img alt="Laravel" src="https://img.shields.io/badge/Laravel-24352a?style=flat-square&logo=laravel&logoColor=a7d4b3" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-24352a?style=flat-square&logo=javascript&logoColor=a7d4b3" /> <img alt="React" src="https://img.shields.io/badge/React-24352a?style=flat-square&logo=react&logoColor=a7d4b3" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-24352a?style=flat-square&logo=nextdotjs&logoColor=a7d4b3" /> <img alt="Astro" src="https://img.shields.io/badge/Astro-24352a?style=flat-square&logo=astro&logoColor=a7d4b3" /><br />
+  <img alt="Python" src="https://img.shields.io/badge/Python-24352a?style=flat-square&logo=python&logoColor=a7d4b3" /> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-24352a?style=flat-square&logo=pytorch&logoColor=a7d4b3" /> <img alt="Spark" src="https://img.shields.io/badge/Spark-24352a?style=flat-square&logo=apachespark&logoColor=a7d4b3" /> <img alt="Kafka" src="https://img.shields.io/badge/Kafka-24352a?style=flat-square&logo=apachekafka&logoColor=a7d4b3" /> <img alt="Rust" src="https://img.shields.io/badge/Rust-24352a?style=flat-square&logo=rust&logoColor=a7d4b3" /><br />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-24352a?style=flat-square&logo=mysql&logoColor=a7d4b3" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-24352a?style=flat-square&logo=postgresql&logoColor=a7d4b3" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-24352a?style=flat-square&logo=sqlite&logoColor=a7d4b3" /> <img alt="AWS" src="https://img.shields.io/badge/AWS-24352a?style=flat-square&logo=amazonwebservices&logoColor=a7d4b3" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-24352a?style=flat-square&logo=docker&logoColor=a7d4b3" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-24352a?style=flat-square&logo=vercel&logoColor=a7d4b3" /><br />
+</p>
 
 <br />
 
