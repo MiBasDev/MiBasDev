@@ -63,10 +63,6 @@ abiertos de MeteoGalicia.
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-24352a?style=flat-square&logo=mysql&logoColor=a7d4b3" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-24352a?style=flat-square&logo=postgresql&logoColor=a7d4b3" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-24352a?style=flat-square&logo=sqlite&logoColor=a7d4b3" /> <img alt="AWS" src="https://img.shields.io/badge/AWS-24352a?style=flat-square&logo=amazonwebservices&logoColor=a7d4b3" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-24352a?style=flat-square&logo=docker&logoColor=a7d4b3" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-24352a?style=flat-square&logo=vercel&logoColor=a7d4b3" /><br />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
-  <img height="150" alt="Lenguajes que más uso en GitHub (incluye repos privados)" src="./assets/langs-light.svg" />
-</picture>
 
 <br />
 
